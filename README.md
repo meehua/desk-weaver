@@ -17,7 +17,7 @@ DeskWeaver 是一个基于 Tauri v2 的 Windows 桌面美化软件（目前仅�
 - 前后端统一日志文件与大小轮转
 - 根据系统偏好的暗色/亮色主题
 
-壁纸嵌入依赖 Windows Explorer 的未公开 Shell 行为，支持范围和手工验证见 [`docs/testing/windows-wallpaper-matrix.md`](docs/testing/windows-wallpaper-matrix.md)。
+壁纸嵌入依赖 Windows Explorer 的未公开 Shell 行为。
 
 ## 技术栈
 
